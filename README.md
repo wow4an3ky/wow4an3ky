@@ -1,7 +1,7 @@
 ## Hi, I'm Vladimir 👋
 
 
-🔭 Python autotesting in the engineering company YADRO      
+🔭 ex-Python autotesting in the engineering company YADRO      
 🌱 NNGU student 4th year applied mathematics and informatics       
 ⚡ My hobby is neural networks and everything connected with them      
 📫 You can contact me, ask a question or suggest something in my telegram channe - @vovkandneuro      
