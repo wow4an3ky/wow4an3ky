@@ -2,7 +2,9 @@
 
 
 🔭 ex-Python autotesting in the engineering company YADRO      
-🌱 Higher education from UNN (Lobachevsky University) in Applied Mathematics and Informatics       
+🌱 Bachelor’s degree from UNN (Lobachevsky University) in the field of Applied Mathematics and Computer Science       
+🤖 I am a master’s student at UNN (Lobachevsky University), specializing in "Artificial Intelligence and Computer Graphics" (a program in collaboration with Huawei)     
+🤘 A student at Avito Academy in the Data Science track     
 ⚡ My hobby is machine learnin, neural networks and everything connected with them            
 😄 My life in instagram - @wow4an3ky      
 
